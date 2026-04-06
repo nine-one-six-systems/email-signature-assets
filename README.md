@@ -1,21 +1,27 @@
 # Email signature assets
 
-Public logos and headshots for HTML email signatures (Nine One Six ecosystem).  
-Use **raw** URLs so images load in mail clients:
+Public logos, headshots, and **theme icons** for HTML email signatures (Nine One Six ecosystem).
 
-`https://raw.githubusercontent.com/nine-one-six-systems/email-signature-assets/main/<company-folder>/logos/<file>`  
-`https://raw.githubusercontent.com/nine-one-six-systems/email-signature-assets/main/<company-folder>/headshots/<file>`
+## Raw URLs
 
-## Folders
+Base: `https://raw.githubusercontent.com/nine-one-six-systems/email-signature-assets/main`
+
+- Logos: `{base}/{company}/logos/{file}.png`
+- Headshots: `{base}/{company}/headshots/{file}.png`
+- Inline/social icons: `{base}/icons/{theme}/phone.png` (and mobile, email, location, calendar, facebook, instagram, linkedin, x, youtube)
+
+## Companies
 
 | Folder | Company |
 |--------|---------|
-| `nineonesix-systems-inc/` | NineOneSix Systems Inc. |
-| `hearth/` | Hearth |
-| `arcadia/` | Arcadia |
-| `preventative-healthcare-solutions/` | Preventative Healthcare Solutions |
-| `forge/` | Forge |
-| `foundry/` | Foundry |
-| `trade-stone-group/` | Trade Stone Group |
+| nineonesix-systems-inc/ | NineOneSix Systems Inc. |
+| hearth/ | Hearth |
+| arcadia/ | Arcadia |
+| preventative-healthcare-solutions/ | Preventative Healthcare Solutions |
+| forge/ | Forge |
+| foundry/ | Foundry |
+| trade-stone-group/ | Trade Stone Group |
 
-Each company directory has `logos/` and `headshots/`. Add PNG/JPG/WebP as needed; prefer reasonable file sizes for email.
+## Theme folders (icons)
+
+Themes match `logoColor` in the Paperclip signature plugin: midnightBlue, sunburst, amethyst, aqua, rose, copper, forest, amber, tealGreen, mint, sky, emerald.
