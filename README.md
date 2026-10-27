@@ -25,3 +25,5 @@ Base: `https://raw.githubusercontent.com/nine-one-six-systems/email-signature-as
 ## Theme folders (icons)
 
 Themes match `logoColor` in the Paperclip signature plugin: midnightBlue, sunburst, amethyst, aqua, rose, copper, forest, amber, tealGreen, mint, sky, emerald.
+
+NineOneSix (2026-10 rebrand), each set recolored to its swatch: nineonesixBurntOrange `#B45309`, nineonesixTeal `#0E7490`, nineonesixGold `#A16207`, nineonesixInk `#1C1917`, and nineonesixWhite `#F5F5F4` for the dark variant.
